@@ -1,6 +1,8 @@
 # Tkinter Bingo 
 
-Tkinter Bingo é um aplicativo desktop que gera cartelas de bingo em formato PDF.
+**Tkinter Bingo** é um programa em Python que funciona como um aplicativo desktop para gerar cartelas de bingo em formato PDF
+
+![demo-ready-tkinter-bingo](https://github.com/user-attachments/assets/ae5cf849-a6c1-4080-a31d-fa789490d9cc)
 
 ## Tabela de Conteúdos
 
@@ -48,7 +50,7 @@ cd tkinter-bingo
 ### Criar um ambiente virtual
 Você pode usar o gerenciador de ambientes virtuais que preferir. No exemplo a seguir, utilizamos o python-venv, que já vem incluído na instalação padrão do Python, para criar um ambiente virtual chamado venv.
 
-> [!INFO]
+> [!NOTE]
 > Em sistemas Linux, pode ser necessário especificar a versão do Python, por exemplo **python3 -m venv venv**, em vez de **python -m venv venv**
 
 ### Ativar o ambiente virtual
